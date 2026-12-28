@@ -85,7 +85,7 @@ button {
 .app-shell {
   max-width: 860px;
   margin: 0 auto;
-  padding: 0 16px 96px;
+  padding: 0 calc(16px + env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
 }
 
 /* ==================== 上部ヘッダー ==================== */
@@ -97,7 +97,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 12px 0;
+  padding: calc(12px + env(safe-area-inset-top)) 0 12px;
   background: color-mix(in srgb, var(--bg) 90%, transparent);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -823,7 +823,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 14px 20px;
+  padding: calc(14px + env(safe-area-inset-top)) 20px 14px;
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -1065,7 +1065,7 @@ button {
 
 @media (max-width: 560px) {
   .topbar {
-    padding: 10px 0;
+    padding: calc(10px + env(safe-area-inset-top)) 0 10px;
   }
   .brand-name {
     font-size: 18px;
